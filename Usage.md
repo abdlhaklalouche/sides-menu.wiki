@@ -109,3 +109,7 @@ To make the menu take the full width of the page you have just to add `full` cla
    </div>
 </div>
 ```
+
+### Live examples
+
+[https://codepen.io/abdlhaklalouche/full/yjYBzy/](https://codepen.io/abdlhaklalouche/full/yjYBzy/)
