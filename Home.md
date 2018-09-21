@@ -21,7 +21,7 @@ via CDN
 
 ### Importation of files
 
-You can import files directly from the CDN  or install from npm package manager and import files:
+You can import files directly from the CDN  or install from npm package manager and import files trough Webpack :
 
 ##### stylesheet
 
